@@ -9,4 +9,4 @@ The order does not reflect priorities, the following is a loose collection.
 - Summarize all generated log-files
 - Remove/Compress intermediate files to save up space
 - If wished, pipe read counts into a R script for analysis
-- Adapter analysis (what generated the overrepresented sequence?)
+- Adapter analysis (what generated the overrepresented sequence?), using BLAST
