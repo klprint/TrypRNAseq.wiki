@@ -1,5 +1,5 @@
 # Project Roadmap
-This page will summarize future features of TrypRNAseq.
+This page will summarize future features of TrypRNAseq. Feel free to submit your ideas!
 
 ## Planned features
 The order does not reflect priorities, the following is a loose collection.
@@ -10,3 +10,6 @@ The order does not reflect priorities, the following is a loose collection.
 - Remove/Compress intermediate files to save up space
 - If wished, pipe read counts into a R script for analysis
 - Adapter analysis (what generated the overrepresented sequence?), using BLAST
+- Check for enough storage previous to start of the pipeline
+  - Need some estimation of the needed space, depending on raw-read files
+- Process more files than threads the computer can handle with parallel cutadapt by batch-wise processing
