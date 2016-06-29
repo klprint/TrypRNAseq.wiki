@@ -8,6 +8,7 @@ The order does not reflect priorities, the following is a loose collection.
 - Accept read files which are mixed gzipped and uncompressed
 - Summarize all generated log-files
 - Remove/Compress intermediate files to save up space
+  - Let the user decide which files to keep and which to remove
 - If wished, pipe read counts into a R script for analysis
 - Adapter analysis (what generated the overrepresented sequence?), using BLAST
 - Check for enough storage previous to start of the pipeline
