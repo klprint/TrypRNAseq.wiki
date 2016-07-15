@@ -14,3 +14,4 @@ The order does not reflect priorities, the following is a loose collection.
 - Check for enough storage previous to start of the pipeline
   - Need some estimation of the needed space, depending on raw-read files
 - Process more files than threads the computer can handle with parallel cutadapt by batch-wise processing
+- Quality process the reads by removing reads with low sequencing score
