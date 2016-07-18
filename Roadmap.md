@@ -4,7 +4,7 @@ This page will summarize future features of TrypRNAseq. Feel free to submit your
 ## Planned features
 The order does not reflect priorities, the following is a loose collection.
 
-- __Check for each step, whether previous step worked properly__
+- **Check for each step, whether previous step worked properly**
 - Auto detect to be processed files
 - Accept read files which are mixed gzipped and uncompressed
 - Summarize all generated log-files
