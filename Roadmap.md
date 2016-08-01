@@ -4,6 +4,7 @@ This page will summarize future features of TrypRNAseq. Feel free to submit your
 ## Planned features
 The order does not reflect priorities, the following is a loose collection.
 
+- **Bugfix** Stop cutadapt if adapter fast file is empty
 - **Check for each step, whether previous step worked properly**
 - Auto detect to be processed files
 - Accept read files which are mixed gzipped and uncompressed
